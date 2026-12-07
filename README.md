@@ -1,6 +1,6 @@
 # DeepTrack: Real-Time Multi-Object Tracking with Deep Learning
 
-![Pipeline Demo](assets/demo.mp4)
+![Pipeline Demo](assets/demo.gif)
 
 ---
 
